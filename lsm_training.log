@@ -1,0 +1,121 @@
+nohup: ignoring input
+Loading dataset...
+Dataset loaded: 549202 edges
+Positive edges (friends): 425072
+Negative edges (foes): 124130
+
+🎲 SNOWBALL SAMPLING: Building connected subgraph with ~1000 nodes
+   Sampled 1000 nodes using snowball method
+
+Working with 1000 nodes and 19033 edges
+This represents 3.5% of all edges in the network
+Average degree: 38.1
+
+⏱ Estimated total runtime: ~30-60 minutes
+   (Training 5 models with 1000 nodes × 2D = 2002 parameters each)
+   (Processing 19033 edges per iteration)
+Training set: 16178 edges
+Test set: 2855 edges
+Latent space dimension: 2D
+Total parameters to optimize per model: 2002
+
+============================================================
+TRAINING ALL MODELS
+============================================================
+
+[1/5] Euclidean (L2)
+------------------------------------------------------------
+
+Training Euclidean (L2)...
+  Optimizing:   0%|          | 0/30 [00:00<?, ?iter/s]  Optimizing:   3%|▎         | 1/30 [00:02<00:58,  2.00s/iter]  Optimizing:   7%|▋         | 2/30 [00:03<00:39,  1.41s/iter]  Optimizing:  10%|█         | 3/30 [00:04<00:33,  1.22s/iter]  Optimizing:  13%|█▎        | 4/30 [00:05<00:29,  1.14s/iter]  Optimizing:  17%|█▋        | 5/30 [00:06<00:27,  1.09s/iter]  Optimizing:  20%|██        | 6/30 [00:07<00:25,  1.06s/iter]  Optimizing:  23%|██▎       | 7/30 [00:08<00:23,  1.04s/iter]  Optimizing:  23%|██▎       | 7/30 [00:08<00:26,  1.14s/iter]
+  Optimization completed. Final loss: 7682.93
+  Alpha_pos: 6.002, Alpha_neg: 2.702
+  Iterations: 7, Function evals: 16024
+  Evaluating on test set...
+  ✓ AUC Friends: 0.6567, AUC Foes: 0.6567, Test Acc: 0.8203
+  ⏱ Training time: 8.0s (0.1 min)
+  💾 Intermediate results saved
+
+[2/5] Manhattan (L1)
+------------------------------------------------------------
+
+Training Manhattan (L1)...
+  Optimizing:   0%|          | 0/30 [00:00<?, ?iter/s]  Optimizing:   3%|▎         | 1/30 [00:01<00:56,  1.95s/iter]  Optimizing:   7%|▋         | 2/30 [00:02<00:38,  1.37s/iter]  Optimizing:  10%|█         | 3/30 [00:03<00:32,  1.19s/iter]  Optimizing:  13%|█▎        | 4/30 [00:04<00:28,  1.10s/iter]  Optimizing:  17%|█▋        | 5/30 [00:05<00:26,  1.05s/iter]  Optimizing:  20%|██        | 6/30 [00:06<00:24,  1.02s/iter]  Optimizing:  23%|██▎       | 7/30 [00:07<00:23,  1.00s/iter]  Optimizing:  23%|██▎       | 7/30 [00:07<00:25,  1.11s/iter]
+  Optimization completed. Final loss: 7066.20
+  Alpha_pos: 6.305, Alpha_neg: 2.628
+  Iterations: 7, Function evals: 16024
+  Evaluating on test set...
+  ✓ AUC Friends: 0.6830, AUC Foes: 0.6830, Test Acc: 0.8305
+  ⏱ Training time: 7.7s (0.1 min)
+  💾 Intermediate results saved
+
+[3/5] Chebyshev (L∞)
+------------------------------------------------------------
+
+Training Chebyshev (L∞)...
+  Optimizing:   0%|          | 0/30 [00:00<?, ?iter/s]  Optimizing:   3%|▎         | 1/30 [00:02<01:11,  2.45s/iter]  Optimizing:   7%|▋         | 2/30 [00:03<00:48,  1.73s/iter]  Optimizing:  10%|█         | 3/30 [00:04<00:40,  1.50s/iter]  Optimizing:  13%|█▎        | 4/30 [00:06<00:36,  1.39s/iter]  Optimizing:  17%|█▋        | 5/30 [00:07<00:33,  1.34s/iter]  Optimizing:  20%|██        | 6/30 [00:08<00:31,  1.30s/iter]  Optimizing:  23%|██▎       | 7/30 [00:09<00:29,  1.28s/iter]  Optimizing:  23%|██▎       | 7/30 [00:09<00:32,  1.41s/iter]
+  Optimization completed. Final loss: 7971.27
+  Alpha_pos: 5.997, Alpha_neg: 2.819
+  Iterations: 7, Function evals: 16024
+  Evaluating on test set...
+  ✓ AUC Friends: 0.5881, AUC Foes: 0.5881, Test Acc: 0.8172
+  ⏱ Training time: 9.8s (0.2 min)
+  💾 Intermediate results saved
+
+[4/5] Spherical
+------------------------------------------------------------
+
+Training Spherical...
+  Optimizing:   0%|          | 0/30 [00:00<?, ?iter/s]  Optimizing:   3%|▎         | 1/30 [00:04<01:56,  4.02s/iter]  Optimizing:   7%|▋         | 2/30 [00:06<01:19,  2.84s/iter]  Optimizing:  10%|█         | 3/30 [00:08<01:06,  2.46s/iter]  Optimizing:  13%|█▎        | 4/30 [00:10<00:59,  2.29s/iter]  Optimizing:  17%|█▋        | 5/30 [00:12<00:54,  2.19s/iter]  Optimizing:  20%|██        | 6/30 [00:14<00:51,  2.13s/iter]  Optimizing:  23%|██▎       | 7/30 [00:16<00:48,  2.09s/iter]  Optimizing:  23%|██▎       | 7/30 [00:16<00:52,  2.30s/iter]
+  Optimization completed. Final loss: 11324.71
+  Alpha_pos: 5.753, Alpha_neg: 0.263
+  Iterations: 7, Function evals: 16024
+  Evaluating on test set...
+  ✓ AUC Friends: 0.4976, AUC Foes: 0.4976, Test Acc: 0.7433
+  ⏱ Training time: 16.1s (0.3 min)
+  💾 Intermediate results saved
+
+[5/5] Hyperbolic (Poincaré)
+------------------------------------------------------------
+
+Training Hyperbolic (Poincaré)...
+  Optimizing:   0%|          | 0/30 [00:00<?, ?iter/s]  Optimizing:   3%|▎         | 1/30 [00:05<02:41,  5.56s/iter]  Optimizing:   7%|▋         | 2/30 [00:08<01:50,  3.93s/iter]  Optimizing:  10%|█         | 3/30 [00:11<01:32,  3.41s/iter]  Optimizing:  13%|█▎        | 4/30 [00:13<01:22,  3.16s/iter]  Optimizing:  17%|█▋        | 5/30 [00:16<01:15,  3.04s/iter]  Optimizing:  20%|██        | 6/30 [00:19<01:11,  2.96s/iter]  Optimizing:  23%|██▎       | 7/30 [00:22<01:07,  2.91s/iter]  Optimizing:  23%|██▎       | 7/30 [00:22<01:13,  3.20s/iter]
+  Optimization completed. Final loss: 7256.37
+  Alpha_pos: 5.938, Alpha_neg: 2.085
+  Iterations: 7, Function evals: 16024
+  Evaluating on test set...
+  ✓ AUC Friends: 0.7824, AUC Foes: 0.7824, Test Acc: 0.8385
+  ⏱ Training time: 22.4s (0.4 min)
+  💾 Intermediate results saved
+
+============================================================
+RESULTS SUMMARY
+============================================================
+                Model  AUC (Friends)  AUC (Foes)  Test Acc  Train Time (s)
+       Euclidean (L2)       0.656696    0.656696  0.820315        8.010067
+       Manhattan (L1)       0.682986    0.682986  0.830473        7.748377
+       Chebyshev (L∞)       0.588121    0.588121  0.817163        9.837379
+            Spherical       0.497585    0.497585  0.743257       16.115849
+Hyperbolic (Poincaré)       0.782422    0.782422  0.838529       22.371018
+
+============================================================
+INTERPRETATION
+============================================================
+Best model for predicting FRIENDS: Hyperbolic (Poincaré) (AUC: 0.7824)
+Best model for predicting FOES: Hyperbolic (Poincaré) (AUC: 0.7824)
+
+Key Findings:
+- AUC > 0.9: Excellent prediction
+- AUC 0.8-0.9: Good prediction
+- AUC 0.7-0.8: Fair prediction
+- AUC ~ 0.5: Random guess (no better than chance)
+
+⚠ Different result: Hyperbolic (Poincaré) works best for foes in this network
+
+Generating visualizations...
+Visualization saved to lsm_visualization.png
+Results saved to lsm_results.csv
+
+============================================================
+Analysis complete!
+============================================================

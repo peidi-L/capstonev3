@@ -1,0 +1,16 @@
+# Core numerical and data libraries
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+
+# Visualization
+matplotlib>=3.6
+seaborn>=0.12
+
+# Machine learning / metrics
+scikit-learn>=1.1
+
+# Utils
+tqdm>=4.64
+
+

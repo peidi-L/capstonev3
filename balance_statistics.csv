@@ -1,0 +1,5 @@
+Model,Balanced Triads,Unbalanced Triads,Balance Ratio
+Separate Inner-Product,3309,334,0.9083173208893769
+Joint Inner-Product (λ=0.3),3378,304,0.9174361759913091
+Joint Inner-Product (λ=0.5),3232,325,0.9086308687095868
+Joint Inner-Product (λ=0.7),3243,327,0.9084033613445378
