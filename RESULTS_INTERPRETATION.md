@@ -2,7 +2,7 @@
 
 ## Executive Summary
 
-We trained 5 different Latent Space Models on the Slashdot signed social network (500 most active nodes, ~19k edges) and evaluated their ability to predict friend vs foe relationships.
+I trained 5 different Latent Space Models on the Slashdot signed social network (500 most active nodes, ~19k edges) and evaluated their ability to predict friend vs foe relationships.
 
 ## Results Table
 
@@ -49,7 +49,7 @@ The key differentiator is **alpha values**:
 - Higher α_pos means friends are more probable at baseline
 - The ratio α_pos/α_neg varies by geometry (Manhattan: 1.8, Euclidean: 1.6, Hyperbolic: 2.8)
 
-## What This Means for Your Thesis
+## What This Means for My Thesis
 
 ### Hypothesis Testing:
 **Original Hypothesis**: "Spherical geometry best captures antagonism because foes can be placed at antipodal positions."
@@ -63,7 +63,7 @@ The key differentiator is **alpha values**:
 2. **Hyperbolic geometry shows promise** - may capture implicit hierarchy
 3. **Different distance metrics matter** - L1 > L2 > L∞ in this network
 
-### Possible Explanations:
+### Some Possible Explanations:
 
 **Why did Spherical fail?**
 - Slashdot foes are NOT maximally distant (antipodal)
@@ -81,7 +81,7 @@ The key differentiator is **alpha values**:
 - Core-periphery structure common in social networks
 - Exponential distance growth useful for modeling communities
 
-## Recommendations for Thesis
+## Further Writing
 
 ### Chapter Structure:
 1. **Introduction**: Motivate geometry choice in LSMs
@@ -179,7 +179,7 @@ Both approaches model signed links but emphasize different inductive biases:
 - Use **LSM (Manhattan/Euclidean)** when you want distance-based intuition, easy negative sampling via unconditional probabilities, and competitive predictive performance.
 - Consider **Hyperbolic LSM** when you suspect hierarchical structure; it performed well here, though not as well as Manhattan.
 
-### Suggested next steps
+### Next Steps to be considered
 - Compute a proper edge-existence AUC by adding sampled non-edges to the test set for BIPM.
 - Cross-validate λ in the joint balanced models to see if sign AUC improves further.
 - Try higher-dimensional latent spaces for both approaches (e.g., 3–4D) to test robustness of findings.
